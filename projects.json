@@ -1,0 +1,14 @@
+[
+  {
+    "name": "blog1",
+    "domain": "blog1.solotest.win"
+  },
+  {
+    "name": "portfolio",
+    "domain": "portfolio.solotest.win"
+  },
+  {
+    "name": "ecommerce",
+    "domain": "shop.solotest.win"
+  }
+]

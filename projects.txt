@@ -1,0 +1,11 @@
+# WordPress Projects Configuration File
+# Format: project_name domain.com
+# Lines starting with # are comments and will be ignored
+
+blog1 blog1.solotest.win
+portfolio portfolio.solotest.win
+ecommerce shop.solotest.win
+
+# You can add more projects here
+# news news.solotest.win
+# forum forum.solotest.win
