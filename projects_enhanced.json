@@ -1,0 +1,22 @@
+[
+  {
+    "name": "payment-api",
+    "domain": "api.solotest.win.gh"
+  },
+  {
+    "name": "personnel-system",
+    "domain": "personnel-ns.gov-jh.com"
+  },
+  {
+    "name": "blog-main",
+    "domain": "blog.solotest.win"
+  },
+  {
+    "name": "staging-api",
+    "domain": "staging.api.solotest.win.gh"
+  },
+  {
+    "name": "test-site",
+    "domain": "test-api.solotest.win"
+  }
+]

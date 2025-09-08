@@ -1,0 +1,18 @@
+# Enhanced WordPress Projects Configuration File
+# Format: project_name domain.com
+# Lines starting with # are comments and will be ignored
+
+# Complex domain examples that will pass validation
+payment-api api.payment.com.gh
+personnel-system personnel-ns.gov-jh.com
+blog-main blog.example.com
+staging-api staging.api.payment.com.gh
+test-site test-api.example.org
+
+# Simple examples
+portfolio portfolio.example.com
+ecommerce shop.example.com
+
+# You can add more projects here
+# news-site news.example.com
+# forum-site forum.example.com
